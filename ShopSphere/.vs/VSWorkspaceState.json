@@ -1,0 +1,14 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\ShopSphere.API",
+    "\\ShopSphere.API\\Controllers",
+    "\\ShopSphere.Business",
+    "\\ShopSphere.Business\\Services",
+    "\\ShopSphere.DataAccess",
+    "\\ShopSphere.DataAccess\\Interfaces",
+    "\\ShopSphere.DataAccess\\Repository"
+  ],
+  "SelectedNode": "\\ShopSphere.API\\Controllers\\AuthController.cs",
+  "PreviewInSolutionExplorer": false
+}

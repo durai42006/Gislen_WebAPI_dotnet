@@ -1,0 +1,284 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\API_Assessment\\ShopSphere\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A866F246-4781-410E-BADC-D60F365CA353}|ShopSphere.API\\ShopSphere.API.csproj|d:\\api_assessment\\shopsphere\\shopsphere.api\\controllers\\appcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A866F246-4781-410E-BADC-D60F365CA353}|ShopSphere.API\\ShopSphere.API.csproj|solutionrelative:shopsphere.api\\controllers\\appcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAE55F60-1907-4948-AF9B-9AF429823B76}|ShopSphere.DataAccess\\ShopSphere.DataAccess.csproj|d:\\api_assessment\\shopsphere\\shopsphere.dataaccess\\repository\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAE55F60-1907-4948-AF9B-9AF429823B76}|ShopSphere.DataAccess\\ShopSphere.DataAccess.csproj|solutionrelative:shopsphere.dataaccess\\repository\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAE55F60-1907-4948-AF9B-9AF429823B76}|ShopSphere.DataAccess\\ShopSphere.DataAccess.csproj|d:\\api_assessment\\shopsphere\\shopsphere.dataaccess\\repository\\cartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAE55F60-1907-4948-AF9B-9AF429823B76}|ShopSphere.DataAccess\\ShopSphere.DataAccess.csproj|solutionrelative:shopsphere.dataaccess\\repository\\cartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A866F246-4781-410E-BADC-D60F365CA353}|ShopSphere.API\\ShopSphere.API.csproj|d:\\api_assessment\\shopsphere\\shopsphere.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A866F246-4781-410E-BADC-D60F365CA353}|ShopSphere.API\\ShopSphere.API.csproj|solutionrelative:shopsphere.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99427B4A-1964-4139-8FD7-E781EF7FF754}|ShopSphere.Business\\ShopSphere.Business.csproj|d:\\api_assessment\\shopsphere\\shopsphere.business\\services\\userandadminservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99427B4A-1964-4139-8FD7-E781EF7FF754}|ShopSphere.Business\\ShopSphere.Business.csproj|solutionrelative:shopsphere.business\\services\\userandadminservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAE55F60-1907-4948-AF9B-9AF429823B76}|ShopSphere.DataAccess\\ShopSphere.DataAccess.csproj|d:\\api_assessment\\shopsphere\\shopsphere.dataaccess\\interfaces\\icartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAE55F60-1907-4948-AF9B-9AF429823B76}|ShopSphere.DataAccess\\ShopSphere.DataAccess.csproj|solutionrelative:shopsphere.dataaccess\\interfaces\\icartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A866F246-4781-410E-BADC-D60F365CA353}|ShopSphere.API\\ShopSphere.API.csproj|d:\\api_assessment\\shopsphere\\shopsphere.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A866F246-4781-410E-BADC-D60F365CA353}|ShopSphere.API\\ShopSphere.API.csproj|solutionrelative:shopsphere.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAE55F60-1907-4948-AF9B-9AF429823B76}|ShopSphere.DataAccess\\ShopSphere.DataAccess.csproj|d:\\api_assessment\\shopsphere\\shopsphere.dataaccess\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAE55F60-1907-4948-AF9B-9AF429823B76}|ShopSphere.DataAccess\\ShopSphere.DataAccess.csproj|solutionrelative:shopsphere.dataaccess\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAE55F60-1907-4948-AF9B-9AF429823B76}|ShopSphere.DataAccess\\ShopSphere.DataAccess.csproj|d:\\api_assessment\\shopsphere\\shopsphere.dataaccess\\repository\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAE55F60-1907-4948-AF9B-9AF429823B76}|ShopSphere.DataAccess\\ShopSphere.DataAccess.csproj|solutionrelative:shopsphere.dataaccess\\repository\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99427B4A-1964-4139-8FD7-E781EF7FF754}|ShopSphere.Business\\ShopSphere.Business.csproj|d:\\api_assessment\\shopsphere\\shopsphere.business\\interfaces\\iuserandadminservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99427B4A-1964-4139-8FD7-E781EF7FF754}|ShopSphere.Business\\ShopSphere.Business.csproj|solutionrelative:shopsphere.business\\interfaces\\iuserandadminservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAE55F60-1907-4948-AF9B-9AF429823B76}|ShopSphere.DataAccess\\ShopSphere.DataAccess.csproj|d:\\api_assessment\\shopsphere\\shopsphere.dataaccess\\repository\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAE55F60-1907-4948-AF9B-9AF429823B76}|ShopSphere.DataAccess\\ShopSphere.DataAccess.csproj|solutionrelative:shopsphere.dataaccess\\repository\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99427B4A-1964-4139-8FD7-E781EF7FF754}|ShopSphere.Business\\ShopSphere.Business.csproj|d:\\api_assessment\\shopsphere\\shopsphere.business\\dto\\viewcartdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99427B4A-1964-4139-8FD7-E781EF7FF754}|ShopSphere.Business\\ShopSphere.Business.csproj|solutionrelative:shopsphere.business\\dto\\viewcartdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99427B4A-1964-4139-8FD7-E781EF7FF754}|ShopSphere.Business\\ShopSphere.Business.csproj|d:\\api_assessment\\shopsphere\\shopsphere.business\\services\\loginservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99427B4A-1964-4139-8FD7-E781EF7FF754}|ShopSphere.Business\\ShopSphere.Business.csproj|solutionrelative:shopsphere.business\\services\\loginservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99427B4A-1964-4139-8FD7-E781EF7FF754}|ShopSphere.Business\\ShopSphere.Business.csproj|d:\\api_assessment\\shopsphere\\shopsphere.business\\services\\registerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99427B4A-1964-4139-8FD7-E781EF7FF754}|ShopSphere.Business\\ShopSphere.Business.csproj|solutionrelative:shopsphere.business\\services\\registerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99427B4A-1964-4139-8FD7-E781EF7FF754}|ShopSphere.Business\\ShopSphere.Business.csproj|d:\\api_assessment\\shopsphere\\shopsphere.business\\dto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99427B4A-1964-4139-8FD7-E781EF7FF754}|ShopSphere.Business\\ShopSphere.Business.csproj|solutionrelative:shopsphere.business\\dto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAE55F60-1907-4948-AF9B-9AF429823B76}|ShopSphere.DataAccess\\ShopSphere.DataAccess.csproj|d:\\api_assessment\\shopsphere\\shopsphere.dataaccess\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DAE55F60-1907-4948-AF9B-9AF429823B76}|ShopSphere.DataAccess\\ShopSphere.DataAccess.csproj|solutionrelative:shopsphere.dataaccess\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 239,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\API_Assessment\\ShopSphere\\ShopSphere.API\\Program.cs",
+              "RelativeDocumentMoniker": "ShopSphere.API\\Program.cs",
+              "ToolTip": "D:\\API_Assessment\\ShopSphere\\ShopSphere.API\\Program.cs",
+              "RelativeToolTip": "ShopSphere.API\\Program.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAewCIAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T05:28:28.49Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AppController.cs",
+              "DocumentMoniker": "D:\\API_Assessment\\ShopSphere\\ShopSphere.API\\Controllers\\AppController.cs",
+              "RelativeDocumentMoniker": "ShopSphere.API\\Controllers\\AppController.cs",
+              "ToolTip": "D:\\API_Assessment\\ShopSphere\\ShopSphere.API\\Controllers\\AppController.cs",
+              "RelativeToolTip": "ShopSphere.API\\Controllers\\AppController.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAqwDMAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T05:51:25.786Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\API_Assessment\\ShopSphere\\ShopSphere.API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "ShopSphere.API\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\API_Assessment\\ShopSphere\\ShopSphere.API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "ShopSphere.API\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T09:24:14.971Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CartRepository.cs",
+              "DocumentMoniker": "D:\\API_Assessment\\ShopSphere\\ShopSphere.DataAccess\\Repository\\CartRepository.cs",
+              "RelativeDocumentMoniker": "ShopSphere.DataAccess\\Repository\\CartRepository.cs",
+              "ToolTip": "D:\\API_Assessment\\ShopSphere\\ShopSphere.DataAccess\\Repository\\CartRepository.cs",
+              "RelativeToolTip": "ShopSphere.DataAccess\\Repository\\CartRepository.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAuwD8AAAByAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T10:17:41.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserAndAdminServices.cs",
+              "DocumentMoniker": "D:\\API_Assessment\\ShopSphere\\ShopSphere.Business\\Services\\UserAndAdminServices.cs",
+              "RelativeDocumentMoniker": "ShopSphere.Business\\Services\\UserAndAdminServices.cs",
+              "ToolTip": "D:\\API_Assessment\\ShopSphere\\ShopSphere.Business\\Services\\UserAndAdminServices.cs",
+              "RelativeToolTip": "ShopSphere.Business\\Services\\UserAndAdminServices.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAgwEQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T09:12:08.369Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GenericRepository.cs",
+              "DocumentMoniker": "D:\\API_Assessment\\ShopSphere\\ShopSphere.DataAccess\\Repository\\GenericRepository.cs",
+              "RelativeDocumentMoniker": "ShopSphere.DataAccess\\Repository\\GenericRepository.cs",
+              "ToolTip": "D:\\API_Assessment\\ShopSphere\\ShopSphere.DataAccess\\Repository\\GenericRepository.cs",
+              "RelativeToolTip": "ShopSphere.DataAccess\\Repository\\GenericRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAC8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T09:20:14.889Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ICartRepository.cs",
+              "DocumentMoniker": "D:\\API_Assessment\\ShopSphere\\ShopSphere.DataAccess\\Interfaces\\ICartRepository.cs",
+              "RelativeDocumentMoniker": "ShopSphere.DataAccess\\Interfaces\\ICartRepository.cs",
+              "ToolTip": "D:\\API_Assessment\\ShopSphere\\ShopSphere.DataAccess\\Interfaces\\ICartRepository.cs",
+              "RelativeToolTip": "ShopSphere.DataAccess\\Interfaces\\ICartRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA8AAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T10:17:23.836Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "D:\\API_Assessment\\ShopSphere\\ShopSphere.DataAccess\\Interfaces\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "ShopSphere.DataAccess\\Interfaces\\IProductRepository.cs",
+              "ToolTip": "D:\\API_Assessment\\ShopSphere\\ShopSphere.DataAccess\\Interfaces\\IProductRepository.cs",
+              "RelativeToolTip": "ShopSphere.DataAccess\\Interfaces\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T11:04:13.759Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "D:\\API_Assessment\\ShopSphere\\ShopSphere.DataAccess\\Repository\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "ShopSphere.DataAccess\\Repository\\ProductRepository.cs",
+              "ToolTip": "D:\\API_Assessment\\ShopSphere\\ShopSphere.DataAccess\\Repository\\ProductRepository.cs",
+              "RelativeToolTip": "ShopSphere.DataAccess\\Repository\\ProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T11:03:53.471Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IUserAndAdminServices.cs",
+              "DocumentMoniker": "D:\\API_Assessment\\ShopSphere\\ShopSphere.Business\\Interfaces\\IUserAndAdminServices.cs",
+              "RelativeDocumentMoniker": "ShopSphere.Business\\Interfaces\\IUserAndAdminServices.cs",
+              "ToolTip": "D:\\API_Assessment\\ShopSphere\\ShopSphere.Business\\Interfaces\\IUserAndAdminServices.cs",
+              "RelativeToolTip": "ShopSphere.Business\\Interfaces\\IUserAndAdminServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T09:12:38.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "D:\\API_Assessment\\ShopSphere\\ShopSphere.DataAccess\\Repository\\UserRepository.cs",
+              "RelativeDocumentMoniker": "ShopSphere.DataAccess\\Repository\\UserRepository.cs",
+              "ToolTip": "D:\\API_Assessment\\ShopSphere\\ShopSphere.DataAccess\\Repository\\UserRepository.cs",
+              "RelativeToolTip": "ShopSphere.DataAccess\\Repository\\UserRepository.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwBcAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T10:20:18.323Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ViewCartDTO.cs",
+              "DocumentMoniker": "D:\\API_Assessment\\ShopSphere\\ShopSphere.Business\\DTO\\ViewCartDTO.cs",
+              "RelativeDocumentMoniker": "ShopSphere.Business\\DTO\\ViewCartDTO.cs",
+              "ToolTip": "D:\\API_Assessment\\ShopSphere\\ShopSphere.Business\\DTO\\ViewCartDTO.cs",
+              "RelativeToolTip": "ShopSphere.Business\\DTO\\ViewCartDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T10:13:20.092Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "LoginService.cs",
+              "DocumentMoniker": "D:\\API_Assessment\\ShopSphere\\ShopSphere.Business\\Services\\LoginService.cs",
+              "RelativeDocumentMoniker": "ShopSphere.Business\\Services\\LoginService.cs",
+              "ToolTip": "D:\\API_Assessment\\ShopSphere\\ShopSphere.Business\\Services\\LoginService.cs",
+              "RelativeToolTip": "ShopSphere.Business\\Services\\LoginService.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAYwC8AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T09:50:56.903Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RegisterService.cs",
+              "DocumentMoniker": "D:\\API_Assessment\\ShopSphere\\ShopSphere.Business\\Services\\RegisterService.cs",
+              "RelativeDocumentMoniker": "ShopSphere.Business\\Services\\RegisterService.cs",
+              "ToolTip": "D:\\API_Assessment\\ShopSphere\\ShopSphere.Business\\Services\\RegisterService.cs",
+              "RelativeToolTip": "ShopSphere.Business\\Services\\RegisterService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T09:50:55.965Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "LoginDTO.cs",
+              "DocumentMoniker": "D:\\API_Assessment\\ShopSphere\\ShopSphere.Business\\DTO\\LoginDTO.cs",
+              "RelativeDocumentMoniker": "ShopSphere.Business\\DTO\\LoginDTO.cs",
+              "ToolTip": "D:\\API_Assessment\\ShopSphere\\ShopSphere.Business\\DTO\\LoginDTO.cs",
+              "RelativeToolTip": "ShopSphere.Business\\DTO\\LoginDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T09:50:48.421Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "D:\\API_Assessment\\ShopSphere\\ShopSphere.DataAccess\\Interfaces\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "ShopSphere.DataAccess\\Interfaces\\IUserRepository.cs",
+              "ToolTip": "D:\\API_Assessment\\ShopSphere\\ShopSphere.DataAccess\\Interfaces\\IUserRepository.cs",
+              "RelativeToolTip": "ShopSphere.DataAccess\\Interfaces\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T09:25:13.738Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
